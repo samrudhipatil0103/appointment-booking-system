@@ -1,0 +1,6 @@
+{
+  "name": "Appointment Booking System",
+  "description": "A premium, responsive healthcare appointment booking system with roles for users, doctors, and admins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
